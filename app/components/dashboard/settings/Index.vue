@@ -294,7 +294,7 @@ onMounted(() => {
                   focus:outline-none
                   dark:border-zinc-800 dark:bg-zinc-950
                 "
-                placeholder="e.g., 888短網址系統"
+                placeholder="e.g., 創造智能短網址系統"
                 :disabled="loading"
               >
             </div>
